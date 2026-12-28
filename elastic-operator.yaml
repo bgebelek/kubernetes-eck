@@ -1,0 +1,11 @@
+---
+apiVersion: helm.cattle.io/v1
+kind: HelmChart
+metadata:
+  name: elastic-operator
+  namespace: kube-system
+spec:
+  repo: https://helm.elastic.co
+  chart: eck-operator
+  createNamespace: true
+  targetNamespace: elastic-system
