@@ -7,7 +7,7 @@ metadata:
 spec:
   count: 2
   elasticsearchRef:
-    name: elasticsearch-cluster
+    name: cluster
     namespace: elastic-system
-    serviceName: elasticsearch-cluster-es-http
+    serviceName: cluster-es-http
   version: 9.5.9
