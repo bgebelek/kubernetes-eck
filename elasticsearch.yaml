@@ -18,7 +18,6 @@ spec:
       volumeClaimTemplates:
         - metadata:
             name: elasticsearch-data
-            namespace: elastic-system
           spec:
             accessModes:
               - ReadWriteOnce
@@ -39,7 +38,6 @@ spec:
       volumeClaimTemplates:
         - metadata:
             name: elasticsearch-data
-            namespace: elastic-system
           spec:
             accessModes:
               - ReadWriteOnce

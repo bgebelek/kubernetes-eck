@@ -9,5 +9,4 @@ spec:
   elasticsearchRef:
     name: cluster
     namespace: elastic-system
-    serviceName: cluster-es-http
   version: 9.5.9
