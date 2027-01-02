@@ -2,12 +2,12 @@
 apiVersion: elasticsearch.k8s.elastic.co/v1
 kind: Elasticsearch
 metadata:
-  name: elasticsearch-cluster
+  name: cluster
   namespace: elastic-system
 spec:
   version: 9.5.9
   nodeSets:
-    - name: master
+    - name: master-nodes
       config:
         node.roles:
           - master
@@ -15,7 +15,7 @@ spec:
       resources:
         limits:
           memory: 2Gi
-    - name: hot
+    - name: hot-nodes
       config:
         node.roles:
           - data_content
