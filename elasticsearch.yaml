@@ -15,6 +15,17 @@ spec:
       resources:
         limits:
           memory: 2Gi
+      volumeClaimTemplates:
+        - metadata:
+            name: elasticsearch-data
+            namespace: elastic-system
+          spec:
+            accessModes:
+              - ReadWriteOnce
+            resources:
+              requests:
+                storage: 5Gi
+            storageClassName: local-path
     - name: hot-nodes
       config:
         node.roles:
@@ -25,3 +36,14 @@ spec:
       resources:
         limits:
           memory: 2Gi
+      volumeClaimTemplates:
+        - metadata:
+            name: elasticsearch-data
+            namespace: elastic-system
+          spec:
+            accessModes:
+              - ReadWriteOnce
+            resources:
+              requests:
+                storage: 5Gi
+            storageClassName: local-path
